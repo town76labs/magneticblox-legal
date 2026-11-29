@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MagneticBlox — Build 3D models with magnetic blocks</title>
+<meta name="description" content="Step-by-step 3D building guides for your magnetic blocks. Over 100 models, a first tour with Builder Beaver, picks based on your blocks, and AR. Download MagneticBlox free on the App Store.">
+<meta name="theme-color" content="#6ECDFB">
+<link rel="canonical" href="https://magneticblox.town76labs.com/en/">
+<link rel="alternate" hreflang="tr" href="https://magneticblox.town76labs.com/">
+<link rel="alternate" hreflang="en" href="https://magneticblox.town76labs.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://magneticblox.town76labs.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MagneticBlox">
+<meta property="og:title" content="MagneticBlox — Build 3D models with magnetic blocks">
+<meta property="og:description" content="Step-by-step 3D building guides for your magnetic blocks. Pick a model and build it step by step with Builder Beaver.">
+<meta property="og:url" content="https://magneticblox.town76labs.com/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://magneticblox.town76labs.com/assets/v2/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MagneticBlox — Build 3D models with magnetic blocks">
+<meta name="twitter:description" content="Step-by-step 3D building guides for your magnetic blocks. Pick a model and build it step by step with Builder Beaver.">
+<meta name="twitter:image" content="https://magneticblox.town76labs.com/assets/v2/og-image.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/v2/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/v2/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/v2/apple-touch-icon.png">
+<link rel="preload" href="/assets/v2/fonts/fredoka-tr-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/v2/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MagneticBlox","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://magneticblox.town76labs.com/","downloadUrl":"https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&ct=metaads&mt=8","image":"https://magneticblox.town76labs.com/assets/v2/icon-512.png","description":"Step-by-step 3D building guides for your magnetic blocks. Download MagneticBlox free on the App Store.","inLanguage":["tr","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+@font-face{font-family:'Fredoka TR';font-weight:600;font-display:swap;src:url(/assets/v2/fonts/fredoka-tr-600.woff2) format('woff2')}
+@font-face{font-family:'Fredoka TR';font-weight:700;font-display:swap;src:url(/assets/v2/fonts/fredoka-tr-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(/assets/v2/fonts/nunito-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:800;font-display:swap;src:url(/assets/v2/fonts/nunito-800.woff2) format('woff2')}
+body{margin:0;background:#FFFFFF}
+a{color:#C2540F}a:hover{color:#9A3F08}
+.navlink{color:#172B54;text-decoration:none;padding:10px 16px;border-radius:999px}.navlink:hover{background:#FFE08A;color:#172B54}
+.chunky{transition:transform .12s ease,box-shadow .12s ease}.chunky:hover{transform:translateY(2px)}
+.float{animation:mbfloat 5.5s ease-in-out infinite}.float2{animation:mbfloat 6.5s ease-in-out -2s infinite}
+@keyframes mbfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){.float,.float2{animation:none}.chunky{transition:none}}
+@media (max-width:820px){.navlinks{display:none!important}.hide-sm{display:none!important}.grid2{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:820px){.frow{flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:24px!important}.cta-text{padding-bottom:0!important}}
+@media (max-width:620px){.stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important}.stat{flex-direction:column;align-items:flex-start!important;gap:10px!important;padding:16px!important}}
+@media (max-width:620px){.h1fit{font-size:calc((100vw - 48px) / 9.6)!important}}
+@media (max-width:400px){.topnav{gap:10px!important}.brandname{font-size:19px!important}.lang{padding:7px 9px!important}}
+@media (max-width:620px){.protitle{font-size:24px!important}.mcard,.mstage,.misland{width:150px!important}.mstage{height:154px!important}.mimg{height:86px!important;bottom:56px!important;max-width:116px!important}}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 16px;border-radius:12px;background:#172B54;color:#FFFFFF;font-weight:800;text-decoration:none}.skip-link:focus{top:12px;color:#FFFFFF}
+.mobile-download{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 10px;border-radius:24px;background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:0 12px 28px rgba(23,43,84,0.18),inset 0 0 0 1px rgba(23,43,84,0.07);font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:17px;color:#172B54}
+.mobile-download[hidden]{display:none}.mobile-download img{width:34px;height:34px;border-radius:9px}.mobile-download span{flex:1}
+.mobile-download a{display:flex;align-items:center;height:42px;padding:0 18px;border-radius:21px;background:#F26A1B;box-shadow:0 4px 0 #C24E0C;color:#FFFFFF;text-decoration:none;font-size:17px}
+@media (min-width:821px){.mobile-download{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div style="font-family: 'Nunito', system-ui, sans-serif; font-weight: 700; color: #172B54; background: #FFFFFF; overflow-x: hidden">
+
+<header style="position: relative; background: linear-gradient(180deg, #6ECDFB 0%, #9FDDFD 55%, #B4E5FF 100%); overflow: hidden">
+  <svg aria-hidden="true" class="hide-sm" viewBox="0 0 80 80" style="position: absolute; right: 7%; top: 120px; width: 96px; height: 96px"><circle cx="40" cy="40" r="34" fill="#FCE96A"></circle></svg>
+  <svg aria-hidden="true" class="float2 hide-sm" viewBox="28 18 72 48" style="position: absolute; left: 4%; top: 150px; width: 150px"><g fill="#FFFFFF"><rect x="28" y="44" width="72" height="22" rx="11"></rect><circle cx="50" cy="42" r="14"></circle><circle cx="73" cy="36" r="18"></circle></g></svg>
+  <svg aria-hidden="true" class="float" viewBox="28 18 72 48" style="position: absolute; left: 47%; top: 96px; width: 110px; opacity: 0.9"><g fill="#FFFFFF"><rect x="28" y="44" width="72" height="22" rx="11"></rect><circle cx="50" cy="42" r="14"></circle><circle cx="73" cy="36" r="18"></circle></g></svg>
+
+  <nav class="topnav" aria-label="Main menu" style="position: relative; z-index: 4; max-width: 1200px; margin: 0 auto; padding: 20px 24px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+    <a href="/" aria-label="MagneticBlox home" style="display: flex; align-items: center; gap: 10px; padding: 7px 18px 7px 7px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-decoration: none; color: #172B54">
+      <img src="/assets/v2/logo-icon.svg" alt="" style="width: 38px; height: 38px; border-radius: 10px; display: block">
+      <span class="brandname" style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">MagneticBlox</span>
+    </a>
+    <div class="navlinks" style="display: flex; gap: 2px; padding: 6px; border-radius: 999px; background: rgba(255,255,255,0.72); box-shadow: 0 12px 28px rgba(23,43,84,0.12), inset 0 0 0 1px rgba(23,43,84,0.07); font-weight: 800; font-size: 15px">
+      <a class="navlink" href="#nasil">How it works</a>
+      <a class="navlink" href="#modeller">Models</a>
+      <a class="navlink" href="#ebeveynler">For parents</a>
+      <a class="navlink" href="#pro">Pro</a>
+      <a class="navlink" href="#sss">FAQ</a>
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px">
+      <nav aria-label="Page language" style="display: flex; padding: 4px; border-radius: 999px; background: rgba(255,255,255,0.72); font-weight: 800; font-size: 13px">
+        <a class="lang language-link" href="/" lang="tr" hreflang="tr" style="padding: 8px 12px; border-radius: 999px; color: #172B54; text-decoration: none">TR</a>
+        <a class="lang language-link" href="/en/" lang="en" hreflang="en" aria-current="page" style="padding: 8px 12px; border-radius: 999px; background: #FFE08A; color: #172B54; text-decoration: none">EN</a>
+      </nav>
+    </div>
+  </nav>
+
+  <div id="main" style="position: relative; z-index: 3; max-width: 1200px; margin: 0 auto; padding: 56px 24px 170px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px">
+    <div style="flex: 1 1 560px; min-width: 0">
+      <h1 class="h1fit" style="margin: 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(34px, 4.45vw, 64px); line-height: 1.1; letter-spacing: -0.015em">Build <span style="white-space: nowrap; background: #FFE08A; border-radius: 20px; padding: 0 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; box-shadow: 0 5px 0 #E9BE4A">3D models</span> with magnetic blocks</h1>
+      <p style="margin: 22px 0 0; max-width: 520px; font-size: 19px; line-height: 1.55; color: #24406F">Pick a model, see where every piece goes in the 3D guide, and build the same with your own blocks. Builder Beaver is with you at every step.</p>
+      <div id="hero-download" style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; max-width: 560px">
+        <a class="chunky" href="https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&amp;ct=metaads&amp;mt=8" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #F26A1B; box-shadow: 0 5px 0 #C24E0C; color: #FFFFFF; text-decoration: none; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 18px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>Get it on the App Store</a>
+        <span aria-disabled="true" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 5px 0 #C9D6EA; color: #172B54; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 18px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55648A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>Coming to Android</span>
+      </div>
+    </div>
+
+    <div style="flex: 1 1 400px; min-width: 0; display: flex; justify-content: center">
+      <div style="position: relative; width: 100%; max-width: 560px; aspect-ratio: 560 / 600">
+        <img class="float" src="/assets/v2/m-rocket.webp" alt="" style="position: absolute; left: 3%; top: 8%; width: 7%">
+        <img class="float2" src="/assets/v2/m-balloon.webp" alt="" style="position: absolute; right: 4%; top: 2%; width: 10%">
+        <img src="/assets/v2/phone-home.webp" alt="MagneticBlox home screen: the model in progress, the latest badge and model shelves" style="position: absolute; left: 21%; top: 0; width: 43%; transform: rotate(-6deg); filter: drop-shadow(0 28px 36px rgba(23,43,84,0.32))">
+        <img src="/assets/v2/castle.webp" alt="A castle built from magnetic blocks on a floating island" style="position: absolute; right: 0; bottom: 2%; width: 50%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+        <img src="/assets/v2/mascot-home.webp" alt="Builder Beaver, the app's mascot, waving" style="position: absolute; left: 0; bottom: 0; width: 32%">
+      </div>
+    </div>
+  </div>
+
+  <svg aria-hidden="true" viewBox="0 0 1440 240" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; width: 100%; height: 240px; z-index: 1"><path d="M0 96 C 190 54 420 50 640 86 C 830 116 980 104 1160 70 C 1280 48 1380 52 1440 64 V 240 H 0 Z" fill="#ABE282"></path><path d="M0 132 C 260 88 560 92 860 128 C 1060 150 1270 136 1440 104 V 240 H 0 Z" fill="#62BF4A"></path><path d="M0 176 C 380 140 980 134 1440 168 V 240 H 0 Z" fill="#A1E352"></path></svg>
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 80px; z-index: 2"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+</header>
+
+<section aria-label="MagneticBlox at a glance" style="max-width: 1160px; margin: 0 auto; padding: 28px 24px 24px">
+  <div class="stats" style="display: flex; flex-wrap: wrap; gap: 16px">
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFD3B5; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M3.3 7 12 12l8.7-5"></path><path d="M12 22V12"></path></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">100+</span><span style="font-size: 15px; color: #55648A">models, 50 of them free</span></span>
+    </div>
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BDEFC8; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">12</span><span style="font-size: 15px; color: #55648A">categories</span></span>
+    </div>
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFE08A; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14 7 22l5-3 5 3-1.5-8"></path></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">50</span><span style="font-size: 15px; color: #55648A">badges to earn</span></span>
+    </div>
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BFE2FF; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"></path><path d="M8.5 16.4a5 5 0 0 1 7 0"></path><path d="M5 12.9a10 10 0 0 1 5.2-2.8"></path><path d="M19 12.9a10 10 0 0 0-2.1-1.6"></path><path d="M2 8.8a15 15 0 0 1 4.2-2.7"></path><path d="M22 8.8a15 15 0 0 0-11.3-3.7"></path><path d="M12 20h.01"></path></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">0</span><span style="font-size: 15px; color: #55648A">internet needed</span></span>
+    </div>
+  </div>
+</section>
+
+<section id="nasil" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 40px">
+  <div style="text-align: center; max-width: 680px; margin: 0 auto">
+    <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">HOW IT WORKS</div>
+    <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Pick, build, celebrate</h2>
+    <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.55; color: #55648A">Follow along on screen and build the same on the table with your own blocks. Your first model is ready in three steps.</p>
+  </div>
+  <div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 24px">
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 30px; background: #BFE2FF; overflow: hidden">
+      <div style="padding: 26px 26px 0; display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #F26A1B; box-shadow: 0 4px 0 #C24E0C; color: #FFFFFF; display: grid; place-items: center; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px">1</span>
+        <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 24px">Pick a model</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: #24406F">Animals, vehicles, dinosaurs, space… over 100 models in 12 categories.</p></div>
+      </div>
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-models.webp" alt="All Models screen: colourful model rows and category tags" style="display: block; width: 62%; margin: 26px auto -34%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+    </div>
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 30px; background: #FFE08A; overflow: hidden">
+      <div style="padding: 26px 26px 0; display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #F26A1B; box-shadow: 0 4px 0 #C24E0C; color: #FFFFFF; display: grid; place-items: center; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px">2</span>
+        <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 24px">Build step by step</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: #4A3A0A">At every step new pieces fly onto the island and snap into place.</p></div>
+      </div>
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-build.webp" alt="Build screen: a half-built Sailing Ship on a floating island and the Next step button" style="display: block; width: 62%; margin: 26px auto -34%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+    </div>
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 30px; background: #BDEFC8; overflow: hidden">
+      <div style="padding: 26px 26px 0; display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #F26A1B; box-shadow: 0 4px 0 #C24E0C; color: #FFFFFF; display: grid; place-items: center; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px">3</span>
+        <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 24px">Finish and celebrate</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: #0B4A2A">Confetti, a happy Builder Beaver and a new badge are waiting for you.</p></div>
+      </div>
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-done.webp" alt="Well done card: the finished model with its block and step count" style="display: block; width: 62%; margin: 26px auto -34%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+    </div>
+  </div>
+</section>
+
+<section aria-label="Features" style="max-width: 1160px; margin: 0 auto; padding: 56px 24px 24px; display: flex; flex-direction: column; gap: 40px">
+  <div class="frow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">STEP-BY-STEP GUIDE</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Builder Beaver shows the way at every step</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">On your first model, a short tour shows how the app works. Then at every step he tells you which pieces you need, and you can rotate and zoom to see the model from every angle.</p>
+      <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; font-weight: 800; font-size: 14px">
+        <span style="padding: 10px 14px; border-radius: 999px; background: #EFF3FA">Short first tour</span>
+        <span style="padding: 10px 14px; border-radius: 999px; background: #EFF3FA">Pieces for each step</span>
+        <span style="padding: 10px 14px; border-radius: 999px; background: #EFF3FA">Rotate and zoom</span>
+      </div>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; position: relative; display: flex; justify-content: center; padding: 36px 0; border-radius: 36px; background: linear-gradient(180deg, #6ECDFB, #B4E5FF)">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-guide.webp" alt="First-time guide: Builder Beaver explains the pieces bubble" style="width: 46%; max-width: 250px; filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+
+  <div class="frow" style="display: flex; flex-wrap: wrap-reverse; flex-direction: row-reverse; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">INVENTORY</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Picks based on the blocks you own</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">How many squares and triangles do you have? Enter them once and instantly see which models you can build right now. If a piece is missing, the app tells you.</p>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; padding: 36px 0; border-radius: 36px; background: #FFD3B5">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-inventory.webp" alt="Inventory screen: block types, counts and how many models you can build" style="width: 46%; max-width: 250px; filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+
+  <div class="frow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">AUGMENTED REALITY</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">See your model on your table</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">Put the model you finished on your table with augmented reality, walk around it and follow its steps right there. The first 3 tries are free.</p>
+      <p style="margin: 10px 0 0; font-size: 14px; color: #55648A">On iPhone and iPad models that support augmented reality.</p>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; padding: 36px 0; border-radius: 36px; background: #DBD0FF">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-ar.webp" alt="AR screen: a castle placed on a table and the step picker" style="width: 46%; max-width: 250px; filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+
+  <div class="frow" style="display: flex; flex-wrap: wrap-reverse; flex-direction: row-reverse; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">COLLECTION AND BADGES</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Every model on its own island</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">Your favourite models float in the sky on their own islands. As you finish models, 50 badges unlock in 6 medal shapes, from First Build to Thousand Blocks.</p>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; gap: 4%; padding: 36px 0; border-radius: 36px; background: #BDEFC8">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-collection.webp" alt="Collection screen: favourite models on floating islands" style="width: 38%; max-width: 220px; transform: rotate(-4deg); filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-badges.webp" alt="Achievements screen: badges by category" style="width: 38%; max-width: 220px; transform: rotate(4deg) translateY(18px); filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+</section>
+
+<section id="modeller" style="margin-top: 72px; position: relative; background: linear-gradient(180deg, #6ECDFB 0%, #B4E5FF 100%); overflow: hidden">
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: 80px; transform: scaleY(-1)"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+  <div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 120px 24px 130px">
+    <div style="text-align: center; max-width: 720px; margin: 0 auto">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #172B54">MODELS</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">What shall we build today?</h2>
+      <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.55; color: #24406F">Every one is a real model from the app. From easy to hard: from 3 pieces up to 135.</p>
+    </div>
+    <div style="margin: 28px auto 0; max-width: 900px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-weight: 800; font-size: 14px">
+      <span style="padding: 9px 14px; border-radius: 999px; background: #172B54; color: #FFFFFF">Living Things</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Dinosaurs</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Buildings</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Vehicles</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Space</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Fruits</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Fantasy</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Daily Objects</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Geometric</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Numbers</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Uppercase Letters</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Punctuation Marks</span>
+    </div>
+    <div style="margin-top: 44px; display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 16px">
+              <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-elephant.webp" alt="Elephant model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Elephant</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">51 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-balloon.webp" alt="Hot Air Balloon model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Hot Air Balloon</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">36 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-turtle.webp" alt="Turtle model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Turtle</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">37 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-rocket.webp" alt="Space Rocket model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Space Rocket</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">30 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-stego.webp" alt="Stego model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Stego</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">37 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-camel.webp" alt="Camel model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Camel</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">58 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-ship.webp" alt="Sailing Ship model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Sailing Ship</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">83 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-igloo.webp" alt="Igloo model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Igloo</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">17 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-carslide.webp" alt="Car Slide model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Car Slide</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">64 pieces</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-swan.webp" alt="Swan model" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Swan</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">50 pieces</div>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 80px"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+</section>
+
+<section id="ebeveynler" style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 24px">
+  <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+    <div style="max-width: 640px">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">FOR PARENTS</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Together at the table, not just at the screen</h2>
+    </div>
+    <img loading="lazy" decoding="async" src="/assets/v2/mascot-idle.webp" alt="" class="hide-sm" style="width: 120px">
+  </div>
+  <div class="grid2" style="margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFE08A; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">Made for playing together</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">The phone shows the step, your hands snap the blocks together. Meet your child over the same model.</p></div>
+    </div>
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BFE2FF; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"></path><path d="M8.5 16.4a5 5 0 0 1 7 0"></path><path d="M5 12.9a10 10 0 0 1 5.2-2.8"></path><path d="M19 12.9a10 10 0 0 0-2.1-1.6"></path><path d="M2 8.8a15 15 0 0 1 4.2-2.7"></path><path d="M22 8.8a15 15 0 0 0-11.3-3.7"></path><path d="M12 20h.01"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">No internet needed</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">Once downloaded, models and guides work offline: on the road, on holiday, on a plane.</p></div>
+    </div>
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BDEFC8; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">Your data stays on the device</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">No account, email or location needed. Profile name, progress and settings are stored only on your device.</p></div>
+    </div>
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFD3B5; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">Purchases ask a parent first</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">The Pro window is protected by a parent question, so children can't buy by accident.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pro" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 24px">
+  <div style="text-align: center; max-width: 680px; margin: 0 auto">
+    <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">FREE AND PRO</div>
+    <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Start free, go Pro whenever you like</h2>
+  </div>
+  <div style="margin: 40px auto 0; max-width: 940px; display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+    <div style="flex: 1 1 320px; min-width: 0; padding: 30px; border-radius: 30px; background: #FFFFFF; box-shadow: inset 0 0 0 2px #EEF2F8">
+      <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 26px">Free</div>
+      <p style="margin: 6px 0 0; font-size: 16px; color: #55648A">Download and start right away.</p>
+      <ul style="margin: 20px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>50 models</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Step-by-step 3D guide</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Picks based on your inventory</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Badges and collection</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>3 free AR tries</li>
+      </ul>
+    </div>
+    <div style="flex: 1 1 320px; min-width: 0; position: relative; padding: 30px; border-radius: 30px; background: #F26A1B; box-shadow: 0 6px 0 #C24E0C; color: #FFFFFF; overflow: hidden">
+      <img loading="lazy" decoding="async" src="/assets/v2/mascot-idle.webp" alt="" style="position: absolute; right: 18px; top: 18px; width: 86px">
+      <div style="display: inline-flex; align-items: center; padding: 4px 14px; border: 2px solid #FFFFFF; border-radius: 10px; background: #FFC93C; color: #172B54; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 18px; letter-spacing: 0.04em; transform: rotate(-6deg)">PRO</div>
+      <div class="protitle" style="margin-top: 14px; max-width: calc(100% - 84px); font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 26px; line-height: 1.15; text-wrap: balance">Unlock every model</div>
+      <p style="margin: 6px 0 0; font-size: 19px; font-weight: 800; color: #FFFFFF">Monthly or yearly subscription. Current prices on the App Store.</p>
+      <ul style="margin: 20px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 19px; font-weight: 800">
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>All Pro models</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>A growing library of new models</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>AR on your table</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>All categories</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="sss" style="max-width: 860px; margin: 0 auto; padding: 72px 24px 24px">
+  <div style="text-align: center">
+    <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">FREQUENTLY ASKED</div>
+    <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Before you start</h2>
+  </div>
+  <div style="margin-top: 32px; display: flex; flex-direction: column; gap: 12px">
+    <details open="" style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">What does MagneticBlox do?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">It gives you step-by-step, animated 3D guides for building models with the magnetic blocks you have. At every step it shows which piece goes where.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">Is it free?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">Yes. Download the app for free and build 50 models for free. An optional Pro subscription unlocks the whole catalogue.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">Do I need the internet?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">No. After download, the model library and guides work offline.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">Does AR work on every device?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">AR works on iPhone and iPad models that support augmented reality. On other devices the rest of the app works just the same.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">Is it on Android?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">Not yet. For now it's on iPhone and iPad; the Android version is coming soon.</p>
+    </details>
+  </div>
+</section>
+
+<section style="position: relative; margin-top: 88px; background: linear-gradient(180deg, #6ECDFB 0%, #B4E5FF 100%); overflow: hidden">
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: 80px; transform: scaleY(-1)"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+  <svg aria-hidden="true" class="float hide-sm" viewBox="28 18 72 48" style="position: absolute; right: 8%; top: 120px; width: 140px"><g fill="#FFFFFF"><rect x="28" y="44" width="72" height="22" rx="11"></rect><circle cx="50" cy="42" r="14"></circle><circle cx="73" cy="36" r="18"></circle></g></svg>
+  <div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 120px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 56px">
+    <div class="cta-text" style="flex: 1 1 420px; min-width: 0; max-width: 560px; padding-bottom: 96px">
+      <h2 style="margin: 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(36px, 4.2vw, 56px); line-height: 1.06">Your next model is waiting</h2>
+      <p style="margin: 16px 0 0; font-size: 19px; line-height: 1.55; color: #24406F">Grab your blocks, open the app and start your first model.</p>
+      <div id="final-download" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; max-width: 560px">
+        <a class="chunky" href="https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&amp;ct=metaads&amp;mt=8" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #F26A1B; box-shadow: 0 5px 0 #C24E0C; color: #FFFFFF; text-decoration: none; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 18px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>Get it on the App Store</a>
+        <span aria-disabled="true" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 5px 0 #C9D6EA; color: #172B54; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 18px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55648A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>Coming to Android</span>
+      </div>
+    </div>
+    <div style="position: relative; flex: 0 1 380px; min-width: 0; aspect-ratio: 380 / 400">
+      <img loading="lazy" decoding="async" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 100%">
+      <img loading="lazy" decoding="async" src="/assets/v2/mascot-cheer.webp" alt="Builder Beaver jumping for joy" style="position: absolute; left: 32%; bottom: 34%; width: 36%">
+      <svg aria-hidden="true" viewBox="0 0 380 400" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect x="70" y="80" width="12" height="12" rx="2" fill="#F26A1B" transform="rotate(20 76 86)"></rect><rect x="300" y="60" width="10" height="10" rx="2" fill="#7B55E6" transform="rotate(-15 305 65)"></rect><rect x="320" y="170" width="12" height="12" rx="2" fill="#1FA05A" transform="rotate(35 326 176)"></rect><rect x="40" y="190" width="10" height="10" rx="2" fill="#FFC93C" transform="rotate(-25 45 195)"></rect><circle cx="250" cy="40" r="6" fill="#E5484D"></circle><circle cx="110" cy="30" r="5" fill="#2F6BFF"></circle></svg>
+    </div>
+  </div>
+</section>
+
+<footer style="background: #172B54; color: #C9D3EA">
+  <div style="max-width: 1160px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img loading="lazy" decoding="async" src="/assets/v2/logo-icon.svg" alt="" style="width: 40px; height: 40px; border-radius: 11px">
+      <div><div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 20px; color: #FFFFFF">MagneticBlox</div><div style="font-size: 13px">A <a href="https://town76labs.com" style="color: #FFFFFF">Town76 Labs</a> app · © 2026 Town76 Labs</div></div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 800; font-size: 15px">
+      <a href="/privacy/" style="color: #FFFFFF; text-decoration: none">Privacy</a>
+      <a href="/terms/" style="color: #FFFFFF; text-decoration: none">Terms of use</a>
+      <a href="/support/" style="color: #FFFFFF; text-decoration: none">Support</a>
+      <a class="language-link" href="/" lang="tr" hreflang="tr" style="color: #FFFFFF; text-decoration: none">Türkçe</a>
+    </div>
+  </div>
+  <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 32px; font-size: 13px">The screens and models on this page come from the app itself.</div>
+</footer>
+
+</div>
+<aside class="mobile-download" hidden aria-label="Download the app"><img src="/assets/v2/logo-icon.svg" alt=""><span>MagneticBlox</span><a href="https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&amp;ct=metaads&amp;mt=8">Download</a></aside>
+<script src="/assets/v2/landing.js" defer></script>
+</body>
+</html>

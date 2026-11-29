@@ -1,92 +1,489 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MagneticBlox — Step-by-step 3D magnetic block builder</title>
-  <meta name="description" content="MagneticBlox is a family-friendly mobile app that teaches you to build magnetic block models step by step in 3D." />
-  <link rel="stylesheet" href="assets/styles.css?v=3" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MagneticBlox — Manyetik bloklarla 3B modeller inşa et</title>
+<meta name="description" content="Manyetik blokların için adım adım 3B yapım rehberi. 100'den fazla model, Usta Kunduz'la ilk tur, envantere göre öneriler ve AR. MagneticBlox'u App Store'dan ücretsiz indir.">
+<meta name="theme-color" content="#6ECDFB">
+<link rel="canonical" href="https://magneticblox.town76labs.com/">
+<link rel="alternate" hreflang="tr" href="https://magneticblox.town76labs.com/">
+<link rel="alternate" hreflang="en" href="https://magneticblox.town76labs.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://magneticblox.town76labs.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MagneticBlox">
+<meta property="og:title" content="MagneticBlox — Manyetik bloklarla 3B modeller inşa et">
+<meta property="og:description" content="Manyetik blokların için adım adım 3B yapım rehberi. Modelini seç, Usta Kunduz'la adım adım kur.">
+<meta property="og:url" content="https://magneticblox.town76labs.com/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://magneticblox.town76labs.com/assets/v2/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MagneticBlox — Manyetik bloklarla 3B modeller inşa et">
+<meta name="twitter:description" content="Manyetik blokların için adım adım 3B yapım rehberi. Modelini seç, Usta Kunduz'la adım adım kur.">
+<meta name="twitter:image" content="https://magneticblox.town76labs.com/assets/v2/og-image.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/v2/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/v2/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/v2/apple-touch-icon.png">
+<link rel="preload" href="/assets/v2/fonts/fredoka-tr-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/v2/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MagneticBlox","operatingSystem":"iOS","applicationCategory":"EducationalApplication","url":"https://magneticblox.town76labs.com/","downloadUrl":"https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&ct=metaads&mt=8","image":"https://magneticblox.town76labs.com/assets/v2/icon-512.png","description":"Manyetik blokların için adım adım 3B yapım rehberi. MagneticBlox'u App Store'dan ücretsiz indir.","inLanguage":["tr","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+@font-face{font-family:'Fredoka TR';font-weight:600;font-display:swap;src:url(/assets/v2/fonts/fredoka-tr-600.woff2) format('woff2')}
+@font-face{font-family:'Fredoka TR';font-weight:700;font-display:swap;src:url(/assets/v2/fonts/fredoka-tr-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(/assets/v2/fonts/nunito-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:800;font-display:swap;src:url(/assets/v2/fonts/nunito-800.woff2) format('woff2')}
+body{margin:0;background:#FFFFFF}
+a{color:#C2540F}a:hover{color:#9A3F08}
+.navlink{color:#172B54;text-decoration:none;padding:10px 16px;border-radius:999px}.navlink:hover{background:#FFE08A;color:#172B54}
+.chunky{transition:transform .12s ease,box-shadow .12s ease}.chunky:hover{transform:translateY(2px)}
+.float{animation:mbfloat 5.5s ease-in-out infinite}.float2{animation:mbfloat 6.5s ease-in-out -2s infinite}
+@keyframes mbfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){.float,.float2{animation:none}.chunky{transition:none}}
+@media (max-width:820px){.navlinks{display:none!important}.hide-sm{display:none!important}.grid2{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:820px){.frow{flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:24px!important}.cta-text{padding-bottom:0!important}}
+@media (max-width:620px){.stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important}.stat{flex-direction:column;align-items:flex-start!important;gap:10px!important;padding:16px!important}}
+@media (max-width:620px){.h1fit{font-size:calc((100vw - 48px) / 9.6)!important}}
+@media (max-width:400px){.topnav{gap:10px!important}.brandname{font-size:19px!important}.lang{padding:7px 9px!important}}
+@media (max-width:620px){.protitle{font-size:24px!important}.mcard,.mstage,.misland{width:150px!important}.mstage{height:154px!important}.mimg{height:86px!important;bottom:56px!important;max-width:116px!important}}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 16px;border-radius:12px;background:#172B54;color:#FFFFFF;font-weight:800;text-decoration:none}.skip-link:focus{top:12px;color:#FFFFFF}
+.mobile-download{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 10px;border-radius:24px;background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:0 12px 28px rgba(23,43,84,0.18),inset 0 0 0 1px rgba(23,43,84,0.07);font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:17px;color:#172B54}
+.mobile-download[hidden]{display:none}.mobile-download img{width:34px;height:34px;border-radius:9px}.mobile-download span{flex:1}
+.mobile-download a{display:flex;align-items:center;height:42px;padding:0 18px;border-radius:21px;background:#F26A1B;box-shadow:0 4px 0 #C24E0C;color:#FFFFFF;text-decoration:none;font-size:17px}
+@media (min-width:821px){.mobile-download{display:none!important}}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <div class="brand">Magnetic<span>Blox</span></div>
-      <nav class="site-nav">
-        <a href="./">Home</a>
-        <a href="privacy/">Privacy</a>
-        <a href="terms/">Terms</a>
-        <a href="support/">Support</a>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<div style="font-family: 'Nunito', system-ui, sans-serif; font-weight: 700; color: #172B54; background: #FFFFFF; overflow-x: hidden">
+
+<header style="position: relative; background: linear-gradient(180deg, #6ECDFB 0%, #9FDDFD 55%, #B4E5FF 100%); overflow: hidden">
+  <svg aria-hidden="true" class="hide-sm" viewBox="0 0 80 80" style="position: absolute; right: 7%; top: 120px; width: 96px; height: 96px"><circle cx="40" cy="40" r="34" fill="#FCE96A"></circle></svg>
+  <svg aria-hidden="true" class="float2 hide-sm" viewBox="28 18 72 48" style="position: absolute; left: 4%; top: 150px; width: 150px"><g fill="#FFFFFF"><rect x="28" y="44" width="72" height="22" rx="11"></rect><circle cx="50" cy="42" r="14"></circle><circle cx="73" cy="36" r="18"></circle></g></svg>
+  <svg aria-hidden="true" class="float" viewBox="28 18 72 48" style="position: absolute; left: 47%; top: 96px; width: 110px; opacity: 0.9"><g fill="#FFFFFF"><rect x="28" y="44" width="72" height="22" rx="11"></rect><circle cx="50" cy="42" r="14"></circle><circle cx="73" cy="36" r="18"></circle></g></svg>
+
+  <nav class="topnav" aria-label="Ana menü" style="position: relative; z-index: 4; max-width: 1200px; margin: 0 auto; padding: 20px 24px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+    <a href="/" aria-label="MagneticBlox ana sayfa" style="display: flex; align-items: center; gap: 10px; padding: 7px 18px 7px 7px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-decoration: none; color: #172B54">
+      <img src="/assets/v2/logo-icon.svg" alt="" style="width: 38px; height: 38px; border-radius: 10px; display: block">
+      <span class="brandname" style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px; letter-spacing: -0.01em">MagneticBlox</span>
+    </a>
+    <div class="navlinks" style="display: flex; gap: 2px; padding: 6px; border-radius: 999px; background: rgba(255,255,255,0.72); box-shadow: 0 12px 28px rgba(23,43,84,0.12), inset 0 0 0 1px rgba(23,43,84,0.07); font-weight: 800; font-size: 15px">
+      <a class="navlink" href="#nasil">Nasıl çalışır?</a>
+      <a class="navlink" href="#modeller">Modeller</a>
+      <a class="navlink" href="#ebeveynler">Ebeveynler için</a>
+      <a class="navlink" href="#pro">Pro</a>
+      <a class="navlink" href="#sss">SSS</a>
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px">
+      <nav aria-label="Sayfa dili" style="display: flex; padding: 4px; border-radius: 999px; background: rgba(255,255,255,0.72); font-weight: 800; font-size: 13px">
+        <a class="lang language-link" href="/" lang="tr" hreflang="tr" aria-current="page" style="padding: 8px 12px; border-radius: 999px; background: #FFE08A; color: #172B54; text-decoration: none">TR</a>
+        <a class="lang language-link" href="/en/" lang="en" hreflang="en" style="padding: 8px 12px; border-radius: 999px; color: #172B54; text-decoration: none">EN</a>
       </nav>
     </div>
-  </header>
+  </nav>
 
-  <main>
-    <div class="lang-switch" role="tablist" aria-label="Language">
-      <button type="button" data-lang="en">EN</button>
-      <button type="button" data-lang="tr">TR</button>
+  <div id="main" style="position: relative; z-index: 3; max-width: 1200px; margin: 0 auto; padding: 56px 24px 170px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px">
+    <div style="flex: 1 1 560px; min-width: 0">
+      <h1 class="h1fit" style="margin: 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(34px, 4.45vw, 64px); line-height: 1.1; letter-spacing: -0.015em">Manyetik bloklarla <span style="white-space: nowrap; background: #FFE08A; border-radius: 20px; padding: 0 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; box-shadow: 0 5px 0 #E9BE4A">3B modeller</span> inşa et</h1>
+      <p style="margin: 22px 0 0; max-width: 520px; font-size: 19px; line-height: 1.55; color: #24406F">Modelini seç, her adımda hangi parçanın nereye gittiğini 3B rehberde gör, kendi bloklarınla aynısını kur. Usta Kunduz her adımda yanında.</p>
+      <div id="hero-download" style="margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; max-width: 560px">
+        <a class="chunky" href="https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&amp;ct=metaads&amp;mt=8" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #F26A1B; box-shadow: 0 5px 0 #C24E0C; color: #FFFFFF; text-decoration: none; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 20px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>App Store'dan indir</a>
+        <span aria-disabled="true" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 5px 0 #C9D6EA; color: #172B54; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 20px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55648A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>Android'de yakında</span>
+      </div>
     </div>
 
-    <section class="hero lang-block active" data-lang="en">
-      <h1>Build magnetic block models, step by step.</h1>
-      <p>MagneticBlox is a mobile app that shows kids and families exactly which magnetic block goes where, in beautiful interactive 3D.</p>
-      <div class="cta-row">
-        <a class="cta" href="#features">See features</a>
-        <a class="cta secondary" href="support/">Get support</a>
+    <div style="flex: 1 1 400px; min-width: 0; display: flex; justify-content: center">
+      <div style="position: relative; width: 100%; max-width: 560px; aspect-ratio: 560 / 600">
+        <img class="float" src="/assets/v2/m-rocket.webp" alt="" style="position: absolute; left: 3%; top: 8%; width: 7%">
+        <img class="float2" src="/assets/v2/m-balloon.webp" alt="" style="position: absolute; right: 4%; top: 2%; width: 10%">
+        <img src="/assets/v2/phone-home.webp" alt="MagneticBlox ana sayfası: devam eden model, son kazanılan rozet ve model rafları" style="position: absolute; left: 21%; top: 0; width: 43%; transform: rotate(-6deg); filter: drop-shadow(0 28px 36px rgba(23,43,84,0.32))">
+        <img src="/assets/v2/castle.webp" alt="Manyetik bloklardan kurulmuş şato, yüzen bir adanın üstünde" style="position: absolute; right: 0; bottom: 2%; width: 50%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+        <img src="/assets/v2/mascot-home.webp" alt="Uygulamanın maskotu Usta Kunduz el sallıyor" style="position: absolute; left: 0; bottom: 0; width: 32%">
       </div>
-    </section>
+    </div>
+  </div>
 
-    <section class="hero lang-block" data-lang="tr">
-      <h1>Manyetik blok modellerini adım adım inşa et.</h1>
-      <p>MagneticBlox, çocuklara ve ailelere hangi manyetik bloğun nereye gittiğini etkileşimli 3B olarak gösteren bir mobil uygulamadır.</p>
-      <div class="cta-row">
-        <a class="cta" href="#features">Özellikleri gör</a>
-        <a class="cta secondary" href="support/">Destek al</a>
-      </div>
-    </section>
+  <svg aria-hidden="true" viewBox="0 0 1440 240" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; width: 100%; height: 240px; z-index: 1"><path d="M0 96 C 190 54 420 50 640 86 C 830 116 980 104 1160 70 C 1280 48 1380 52 1440 64 V 240 H 0 Z" fill="#ABE282"></path><path d="M0 132 C 260 88 560 92 860 128 C 1060 150 1270 136 1440 104 V 240 H 0 Z" fill="#62BF4A"></path><path d="M0 176 C 380 140 980 134 1440 168 V 240 H 0 Z" fill="#A1E352"></path></svg>
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 80px; z-index: 2"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+</header>
 
-    <section id="features" class="feature-grid lang-block active" data-lang="en" aria-label="Features">
-      <div class="feature">
-        <h3>Step-by-step 3D</h3>
-        <p>Watch each block slide and snap into place with smooth animations.</p>
-      </div>
-      <div class="feature">
-        <h3>Family-friendly</h3>
-        <p>Designed for ages 6+. No accounts. No ads. A parent gate guards purchases.</p>
-      </div>
-      <div class="feature">
-        <h3>Growing catalog</h3>
-        <p>Houses, vehicles, animals, space and daily-object builds — with more added regularly.</p>
-      </div>
-      <div class="feature">
-        <h3>Offline-first</h3>
-        <p>Models and step recipes live inside the app. Build anywhere, no Wi-Fi needed.</p>
-      </div>
-    </section>
+<section aria-label="Kısaca MagneticBlox" style="max-width: 1160px; margin: 0 auto; padding: 28px 24px 24px">
+  <div class="stats" style="display: flex; flex-wrap: wrap; gap: 16px">
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFD3B5; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M3.3 7 12 12l8.7-5"></path><path d="M12 22V12"></path></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">100+</span><span style="font-size: 15px; color: #55648A">model, 50'si ücretsiz</span></span>
+    </div>
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BDEFC8; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">12</span><span style="font-size: 15px; color: #55648A">kategori</span></span>
+    </div>
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFE08A; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14 7 22l5-3 5 3-1.5-8"></path></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">50</span><span style="font-size: 15px; color: #55648A">rozet kazanılacak</span></span>
+    </div>
+    <div class="stat" style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 24px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BFE2FF; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"></path><path d="M8.5 16.4a5 5 0 0 1 7 0"></path><path d="M5 12.9a10 10 0 0 1 5.2-2.8"></path><path d="M19 12.9a10 10 0 0 0-2.1-1.6"></path><path d="M2 8.8a15 15 0 0 1 4.2-2.7"></path><path d="M22 8.8a15 15 0 0 0-11.3-3.7"></path><path d="M12 20h.01"></path></svg></span>
+      <span><span style="display: block; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 30px; line-height: 1">0</span><span style="font-size: 15px; color: #55648A">internet ihtiyacı</span></span>
+    </div>
+  </div>
+</section>
 
-    <section class="feature-grid lang-block" data-lang="tr">
-      <div class="feature">
-        <h3>Adım adım 3B</h3>
-        <p>Her bloğun yumuşak animasyonlarla yerine kaydığını ve kenetlendiğini izleyin.</p>
+<section id="nasil" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 40px">
+  <div style="text-align: center; max-width: 680px; margin: 0 auto">
+    <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">NASIL ÇALIŞIR?</div>
+    <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Seç, kur, kutla</h2>
+    <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.55; color: #55648A">Ekranda adım adım izle, masada kendi bloklarınla aynısını yap. Üç adımda ilk modelin hazır.</p>
+  </div>
+  <div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 24px">
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 30px; background: #BFE2FF; overflow: hidden">
+      <div style="padding: 26px 26px 0; display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #F26A1B; box-shadow: 0 4px 0 #C24E0C; color: #FFFFFF; display: grid; place-items: center; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px">1</span>
+        <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 24px">Modelini seç</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: #24406F">Hayvanlar, araçlar, dinozorlar, uzay… 12 kategoride 100'den fazla model.</p></div>
       </div>
-      <div class="feature">
-        <h3>Aile dostu</h3>
-        <p>6+ yaş için tasarlandı. Hesap yok. Reklam yok. Satın almalar için ebeveyn kapısı vardır.</p>
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-models.webp" alt="Tüm Modeller ekranı: renkli model satırları ve kategori etiketleri" style="display: block; width: 62%; margin: 26px auto -34%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+    </div>
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 30px; background: #FFE08A; overflow: hidden">
+      <div style="padding: 26px 26px 0; display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #F26A1B; box-shadow: 0 4px 0 #C24E0C; color: #FFFFFF; display: grid; place-items: center; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px">2</span>
+        <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 24px">Adım adım kur</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: #4A3A0A">Her adımda yeni parçalar adaya uçar, “tık” diye yerine oturur.</p></div>
       </div>
-      <div class="feature">
-        <h3>Büyüyen katalog</h3>
-        <p>Evler, taşıtlar, hayvanlar, uzay ve günlük eşya modelleri — düzenli olarak yenileri eklenir.</p>
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-build.webp" alt="Yapım ekranı: yüzen adada yarım kurulmuş Yelkenli Gemi ve Sonraki adım düğmesi" style="display: block; width: 62%; margin: 26px auto -34%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+    </div>
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 30px; background: #BDEFC8; overflow: hidden">
+      <div style="padding: 26px 26px 0; display: flex; gap: 14px; align-items: flex-start">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #F26A1B; box-shadow: 0 4px 0 #C24E0C; color: #FFFFFF; display: grid; place-items: center; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 22px">3</span>
+        <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 24px">Bitir ve kutla</h3><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: #0B4A2A">Konfeti, Usta Kunduz'un sevinci ve yeni bir rozet seni bekliyor.</p></div>
       </div>
-      <div class="feature">
-        <h3>Çevrim dışı çalışır</h3>
-        <p>Modeller ve adımlar uygulamanın içindedir. Her yerde, Wi-Fi olmadan da inşa edebilirsiniz.</p>
-      </div>
-    </section>
-  </main>
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-done.webp" alt="Tebrikler kartı: tamamlanan model, blok ve adım sayısı" style="display: block; width: 62%; margin: 26px auto -34%; filter: drop-shadow(0 18px 24px rgba(23,43,84,0.22))">
+    </div>
+  </div>
+</section>
 
-  <footer>
-    <div>© 2026 Town76 Labs · <a href="mailto:info@town76labs.com">info@town76labs.com</a></div>
-  </footer>
+<section aria-label="Özellikler" style="max-width: 1160px; margin: 0 auto; padding: 56px 24px 24px; display: flex; flex-direction: column; gap: 40px">
+  <div class="frow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">ADIM ADIM REHBER</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Usta Kunduz her adımda yol gösterir</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">İlk modelde kısa bir turla uygulamayı tanıtır. Sonra her adımda hangi parçaların gerektiğini balonunda söyler; modeli çevirip yaklaştırarak her açıdan bakabilirsin.</p>
+      <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; font-weight: 800; font-size: 14px">
+        <span style="padding: 10px 14px; border-radius: 999px; background: #EFF3FA">Kısa ilk tur</span>
+        <span style="padding: 10px 14px; border-radius: 999px; background: #EFF3FA">Her adımın parçaları</span>
+        <span style="padding: 10px 14px; border-radius: 999px; background: #EFF3FA">Çevir ve yaklaştır</span>
+      </div>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; position: relative; display: flex; justify-content: center; padding: 36px 0; border-radius: 36px; background: linear-gradient(180deg, #6ECDFB, #B4E5FF)">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-guide.webp" alt="İlk kullanım rehberi: Usta Kunduz parça balonunu anlatıyor" style="width: 46%; max-width: 250px; filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
 
-  <script src="assets/lang.js?v=3"></script>
+  <div class="frow" style="display: flex; flex-wrap: wrap-reverse; flex-direction: row-reverse; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">ENVANTER</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Elindeki bloklara göre öneriler</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">Kaç karen, kaç üçgenin var? Bir kez gir; hangi modelleri hemen yapabileceğini anında gör. Eksik parça varsa uygulama söyler.</p>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; padding: 36px 0; border-radius: 36px; background: #FFD3B5">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-inventory.webp" alt="Envanter ekranı: blok türleri, adetler ve kaç model yapılabileceği" style="width: 46%; max-width: 250px; filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+
+  <div class="frow" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">ARTIRILMIŞ GERÇEKLİK</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Modelini masanda gör</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">Bitirdiğin modeli artırılmış gerçeklikle masanın üstüne koy, etrafında dolaş, adımlarını orada izle. İlk 3 deneme ücretsiz.</p>
+      <p style="margin: 10px 0 0; font-size: 14px; color: #55648A">Artırılmış gerçekliği destekleyen iPhone ve iPad'lerde.</p>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; padding: 36px 0; border-radius: 36px; background: #DBD0FF">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-ar.webp" alt="AR ekranı: masaya yerleştirilmiş şato ve adım seçici" style="width: 46%; max-width: 250px; filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+
+  <div class="frow" style="display: flex; flex-wrap: wrap-reverse; flex-direction: row-reverse; align-items: center; gap: 40px">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">KOLEKSİYON VE ROZETLER</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.12">Her model kendi adasında</h2>
+      <p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #55648A">Sevdiğin modeller gökyüzünde kendi adalarında durur. Bitirdikçe 6 farklı madalyon şeklinde 50 rozet açılır: İlk Yapı'dan Bin Blok'a kadar.</p>
+    </div>
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; gap: 4%; padding: 36px 0; border-radius: 36px; background: #BDEFC8">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-collection.webp" alt="Koleksiyon ekranı: favori modeller yüzen adalarda" style="width: 38%; max-width: 220px; transform: rotate(-4deg); filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+      <img loading="lazy" decoding="async" src="/assets/v2/phone-badges.webp" alt="Başarılar ekranı: kategorilere göre rozetler" style="width: 38%; max-width: 220px; transform: rotate(4deg) translateY(18px); filter: drop-shadow(0 22px 30px rgba(23,43,84,0.28))">
+    </div>
+  </div>
+</section>
+
+<section id="modeller" style="margin-top: 72px; position: relative; background: linear-gradient(180deg, #6ECDFB 0%, #B4E5FF 100%); overflow: hidden">
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: 80px; transform: scaleY(-1)"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+  <div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 120px 24px 130px">
+    <div style="text-align: center; max-width: 720px; margin: 0 auto">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #172B54">MODELLER</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Bugün ne inşa edelim?</h2>
+      <p style="margin: 14px 0 0; font-size: 18px; line-height: 1.55; color: #24406F">Her biri uygulamadaki gerçek bir model. Kolaydan zora: 3 parçadan 135 parçaya kadar.</p>
+    </div>
+    <div style="margin: 28px auto 0; max-width: 900px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-weight: 800; font-size: 14px">
+      <span style="padding: 9px 14px; border-radius: 999px; background: #172B54; color: #FFFFFF">Canlılar</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Dinozorlar</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Binalar</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Araçlar</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Uzay</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Meyveler</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Fantastik</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Günlük Objeler</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Geometrik</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Sayılar</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Büyük Harfler</span>
+      <span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF">Noktalama İşaretleri</span>
+    </div>
+    <div style="margin-top: 44px; display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 16px">
+              <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-elephant.webp" alt="Fil modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Fil</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">51 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-balloon.webp" alt="Sıcak Hava Balonu modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Sıcak Hava Balonu</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">36 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-turtle.webp" alt="Kaplumbağa modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Kaplumbağa</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">37 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-rocket.webp" alt="Uzay Roketi modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Uzay Roketi</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">30 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-stego.webp" alt="Stego modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Stego</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">37 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-camel.webp" alt="Deve modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Deve</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">58 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-ship.webp" alt="Yelkenli Gemi modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Yelkenli Gemi</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">83 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-igloo.webp" alt="Igloo modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Igloo</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">17 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-carslide.webp" alt="Araç Kaydırağı modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Araç Kaydırağı</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">64 Parça</div>
+          </div>
+        </div>
+      
+        <div class="mcard" style="width: 196px; display: flex; flex-direction: column; align-items: center">
+          <div class="mstage" style="position: relative; width: 196px; height: 200px">
+            <img loading="lazy" decoding="async" class="misland" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 196px">
+            <img loading="lazy" decoding="async" class="mimg" src="/assets/v2/m-swan.webp" alt="Kuğu modeli" style="position: absolute; left: 50%; bottom: 74px; height: 112px; max-width: 150px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 8px 10px rgba(23,43,84,0.18))">
+          </div>
+          <div style="margin-top: -6px; padding: 8px 14px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 4px 14px rgba(23,43,84,0.14); text-align: center">
+            <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 17px">Kuğu</div>
+            <div style="font-weight: 800; font-size: 13px; color: #55648A">50 Parça</div>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 80px"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+</section>
+
+<section id="ebeveynler" style="max-width: 1160px; margin: 0 auto; padding: 64px 24px 24px">
+  <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+    <div style="max-width: 640px">
+      <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">EBEVEYNLER İÇİN</div>
+      <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Ekran başında değil, masa başında birlikte</h2>
+    </div>
+    <img loading="lazy" decoding="async" src="/assets/v2/mascot-idle.webp" alt="" class="hide-sm" style="width: 120px">
+  </div>
+  <div class="grid2" style="margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFE08A; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">Birlikte oynamak için</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">Telefon adımı gösterir, eller blokları birleştirir. Çocuğunuzla aynı modelin üstünde buluşun.</p></div>
+    </div>
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BFE2FF; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"></path><path d="M8.5 16.4a5 5 0 0 1 7 0"></path><path d="M5 12.9a10 10 0 0 1 5.2-2.8"></path><path d="M19 12.9a10 10 0 0 0-2.1-1.6"></path><path d="M2 8.8a15 15 0 0 1 4.2-2.7"></path><path d="M22 8.8a15 15 0 0 0-11.3-3.7"></path><path d="M12 20h.01"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">İnternet gerekmez</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">İndirdikten sonra modeller ve rehberler çevrimdışı çalışır; yolda, yaylada, uçakta.</p></div>
+    </div>
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #BDEFC8; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">Bilgiler cihazda kalır</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">Hesap, e-posta ya da konum gerekmez. Profil adı, ilerleme ve ayarlar yalnızca cihazınızda saklanır.</p></div>
+    </div>
+    <div style="min-width: 0; display: flex; gap: 18px; align-items: flex-start; padding: 26px; border-radius: 26px; background: #F5F7FB">
+      <span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: #FFD3B5; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span>
+      <div><h3 style="margin: 2px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 21px">Satın alma ebeveyne sorulur</h3>
+      <p style="margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: #55648A">Pro penceresi bir ebeveyn sorusuyla korunur; çocuklar yanlışlıkla satın alamaz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pro" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 24px">
+  <div style="text-align: center; max-width: 680px; margin: 0 auto">
+    <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">ÜCRETSİZ VE PRO</div>
+    <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Ücretsiz başla, dilediğinde Pro'ya geç</h2>
+  </div>
+  <div style="margin: 40px auto 0; max-width: 940px; display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+    <div style="flex: 1 1 320px; min-width: 0; padding: 30px; border-radius: 30px; background: #FFFFFF; box-shadow: inset 0 0 0 2px #EEF2F8">
+      <div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 26px">Ücretsiz</div>
+      <p style="margin: 6px 0 0; font-size: 16px; color: #55648A">İndir ve hemen başla.</p>
+      <ul style="margin: 20px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>50 model</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Adım adım 3B rehber</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Envantere göre öneriler</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Rozetler ve koleksiyon</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>3 ücretsiz AR denemesi</li>
+      </ul>
+    </div>
+    <div style="flex: 1 1 320px; min-width: 0; position: relative; padding: 30px; border-radius: 30px; background: #F26A1B; box-shadow: 0 6px 0 #C24E0C; color: #FFFFFF; overflow: hidden">
+      <img loading="lazy" decoding="async" src="/assets/v2/mascot-idle.webp" alt="" style="position: absolute; right: 18px; top: 18px; width: 86px">
+      <div style="display: inline-flex; align-items: center; padding: 4px 14px; border: 2px solid #FFFFFF; border-radius: 10px; background: #FFC93C; color: #172B54; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 18px; letter-spacing: 0.04em; transform: rotate(-6deg)">PRO</div>
+      <div class="protitle" style="margin-top: 14px; max-width: calc(100% - 84px); font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 26px; line-height: 1.15; text-wrap: balance">Tüm modellerin kilidini aç</div>
+      <p style="margin: 6px 0 0; font-size: 19px; font-weight: 800; color: #FFFFFF">Aylık ya da yıllık abonelik. Güncel fiyatlar App Store'da.</p>
+      <ul style="margin: 20px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 19px; font-weight: 800">
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Tüm Pro modeller</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Büyüyen kütüphane, yeni modeller</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>AR ile masanda</li>
+        <li style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Tüm kategoriler</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="sss" style="max-width: 860px; margin: 0 auto; padding: 72px 24px 24px">
+  <div style="text-align: center">
+    <div style="font-weight: 800; font-size: 13px; letter-spacing: 0.08em; color: #C2540F">SIK SORULANLAR</div>
+    <h2 style="margin: 10px 0 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Başlamadan önce</h2>
+  </div>
+  <div style="margin-top: 32px; display: flex; flex-direction: column; gap: 12px">
+    <details open="" style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">MagneticBlox ne yapar?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">Elinizdeki manyetik bloklarla model kurmanız için adım adım, animasyonlu 3B rehberler sunar. Her adımda hangi parçanın nereye gittiğini gösterir.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">Ücretsiz mi?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">Evet. Uygulamayı ücretsiz indirip 50 modeli ücretsiz kurabilirsiniz. Bütün katalog için isteğe bağlı Pro abonelik var.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">İnternet gerekiyor mu?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">Hayır. İndirdikten sonra model kütüphanesi ve rehberler çevrimdışı çalışır.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">AR her cihazda çalışır mı?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">AR, artırılmış gerçekliği destekleyen iPhone ve iPad'lerde çalışır. Desteklemeyen cihazlarda uygulamanın geri kalanı aynen kullanılır.</p>
+    </details>
+    <details style="border-radius: 22px; background: #F5F7FB; padding: 20px 24px">
+      <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 600; font-size: 20px">Android'de var mı?<svg class="plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#172B54" stroke-width="2.6" stroke-linecap="round" style="flex: none; transition: transform .2s"><path d="M12 5v14M5 12h14"></path></svg></summary>
+      <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55648A">Henüz değil. Şimdilik iPhone ve iPad'de; Android sürümü yakında.</p>
+    </details>
+  </div>
+</section>
+
+<section style="position: relative; margin-top: 88px; background: linear-gradient(180deg, #6ECDFB 0%, #B4E5FF 100%); overflow: hidden">
+  <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: 80px; transform: scaleY(-1)"><path d="M0 46 C 48 11 122 11 170 53 C 223 6 307 6 360 52 C 405 13 475 13 520 51 C 576 8 664 8 720 50 C 769 15 846 15 895 49 C 947 10 1028 10 1080 48 C 1126 5 1199 5 1245 47 C 1300 12 1385 12 1440 46 V 80 H 0 Z" fill="#FFFFFF"></path></svg>
+  <svg aria-hidden="true" class="float hide-sm" viewBox="28 18 72 48" style="position: absolute; right: 8%; top: 120px; width: 140px"><g fill="#FFFFFF"><rect x="28" y="44" width="72" height="22" rx="11"></rect><circle cx="50" cy="42" r="14"></circle><circle cx="73" cy="36" r="18"></circle></g></svg>
+  <div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 120px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 56px">
+    <div class="cta-text" style="flex: 1 1 420px; min-width: 0; max-width: 560px; padding-bottom: 96px">
+      <h2 style="margin: 0; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: clamp(36px, 4.2vw, 56px); line-height: 1.06">Sıradaki modelin seni bekliyor</h2>
+      <p style="margin: 16px 0 0; font-size: 19px; line-height: 1.55; color: #24406F">Bloklarını al, uygulamayı aç, ilk modeline başla.</p>
+      <div id="final-download" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; max-width: 560px">
+        <a class="chunky" href="https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&amp;ct=metaads&amp;mt=8" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #F26A1B; box-shadow: 0 5px 0 #C24E0C; color: #FFFFFF; text-decoration: none; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 20px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>App Store'dan indir</a>
+        <span aria-disabled="true" style="flex: 1 1 240px; max-width: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; height: 64px; padding: 0 20px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 5px 0 #C9D6EA; color: #172B54; font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 20px; line-height: 1; white-space: nowrap"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#55648A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>Android'de yakında</span>
+      </div>
+    </div>
+    <div style="position: relative; flex: 0 1 380px; min-width: 0; aspect-ratio: 380 / 400">
+      <img loading="lazy" decoding="async" src="/assets/v2/island.webp" alt="" style="position: absolute; left: 0; bottom: 0; width: 100%">
+      <img loading="lazy" decoding="async" src="/assets/v2/mascot-cheer.webp" alt="Usta Kunduz sevinçle zıplıyor" style="position: absolute; left: 32%; bottom: 34%; width: 36%">
+      <svg aria-hidden="true" viewBox="0 0 380 400" style="position: absolute; inset: 0; width: 100%; height: 100%"><rect x="70" y="80" width="12" height="12" rx="2" fill="#F26A1B" transform="rotate(20 76 86)"></rect><rect x="300" y="60" width="10" height="10" rx="2" fill="#7B55E6" transform="rotate(-15 305 65)"></rect><rect x="320" y="170" width="12" height="12" rx="2" fill="#1FA05A" transform="rotate(35 326 176)"></rect><rect x="40" y="190" width="10" height="10" rx="2" fill="#FFC93C" transform="rotate(-25 45 195)"></rect><circle cx="250" cy="40" r="6" fill="#E5484D"></circle><circle cx="110" cy="30" r="5" fill="#2F6BFF"></circle></svg>
+    </div>
+  </div>
+</section>
+
+<footer style="background: #172B54; color: #C9D3EA">
+  <div style="max-width: 1160px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img loading="lazy" decoding="async" src="/assets/v2/logo-icon.svg" alt="" style="width: 40px; height: 40px; border-radius: 11px">
+      <div><div style="font-family: 'Fredoka TR', 'Fredoka', system-ui; font-weight: 700; font-size: 20px; color: #FFFFFF">MagneticBlox</div><div style="font-size: 13px">Bir <a href="https://town76labs.com" style="color: #FFFFFF">Town76 Labs</a> uygulaması · © 2026 Town76 Labs</div></div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 800; font-size: 15px">
+      <a href="/privacy/" style="color: #FFFFFF; text-decoration: none">Gizlilik</a>
+      <a href="/terms/" style="color: #FFFFFF; text-decoration: none">Kullanım şartları</a>
+      <a href="/support/" style="color: #FFFFFF; text-decoration: none">Destek</a>
+      <a class="language-link" href="/en/" lang="en" hreflang="en" style="color: #FFFFFF; text-decoration: none">English</a>
+    </div>
+  </div>
+  <div style="max-width: 1160px; margin: 0 auto; padding: 0 24px 32px; font-size: 13px">Sayfadaki ekranlar ve modeller uygulamanın kendisinden.</div>
+</footer>
+
+</div>
+<aside class="mobile-download" hidden aria-label="Uygulamayı indir"><img src="/assets/v2/logo-icon.svg" alt=""><span>MagneticBlox</span><a href="https://apps.apple.com/app/apple-store/id6783944825?pt=121649044&amp;ct=metaads&amp;mt=8">App Store'dan indir</a></aside>
+<script src="/assets/v2/landing.js" defer></script>
 </body>
 </html>
