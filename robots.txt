@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magneticblox.town76labs.com/sitemap.xml
