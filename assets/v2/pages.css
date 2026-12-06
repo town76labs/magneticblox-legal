@@ -1,0 +1,107 @@
+/* MagneticBlox 2.0: shared look for the Privacy, Terms, Support and 404 pages (same nav, fonts and footer as the landing page). */
+@font-face{font-family:'Fredoka TR';font-weight:600;font-display:swap;src:url(/assets/v2/fonts/fredoka-tr-600.woff2) format('woff2')}
+@font-face{font-family:'Fredoka TR';font-weight:700;font-display:swap;src:url(/assets/v2/fonts/fredoka-tr-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:600;font-display:swap;src:url(/assets/v2/fonts/nunito-600.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(/assets/v2/fonts/nunito-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:800;font-display:swap;src:url(/assets/v2/fonts/nunito-800.woff2) format('woff2')}
+
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#FFFFFF;font-family:'Nunito',system-ui,sans-serif;font-weight:700;color:#172B54;overflow-x:hidden}
+a{color:#C2540F}a:hover{color:#9A3F08}
+.fd{font-family:'Fredoka TR','Fredoka',system-ui}
+
+/* One page, two languages: the attribute on <html> picks which half shows. */
+html[data-ui="tr"] [data-l="en"],html[data-ui="en"] [data-l="tr"]{display:none!important}
+
+.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 16px;border-radius:12px;background:#172B54;color:#FFFFFF;font-weight:800;text-decoration:none}.skip-link:focus{top:12px;color:#FFFFFF}
+
+/* Sky band */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#6ECDFB 0%,#9FDDFD 60%,#B4E5FF 100%)}
+.hero .cloud{position:absolute;pointer-events:none}
+.hero .edge{position:absolute;left:0;bottom:-1px;width:100%;height:80px;z-index:2}
+.float{animation:mbfloat 5.5s ease-in-out infinite}.float2{animation:mbfloat 6.5s ease-in-out -2s infinite}
+@keyframes mbfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* Top navigation (as on the landing page) */
+.topnav{position:relative;z-index:4;max-width:1200px;margin:0 auto;padding:20px 24px 0;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;padding:7px 18px 7px 7px;border-radius:999px;background:#FFFFFF;box-shadow:0 4px 14px rgba(23,43,84,0.14);text-decoration:none;color:#172B54}
+.brand:hover{color:#172B54}
+.brand img{width:38px;height:38px;border-radius:10px;display:block}
+.brandname{font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:22px;letter-spacing:-0.01em}
+.navlinks{display:flex;gap:2px;padding:6px;border-radius:999px;background:rgba(255,255,255,0.72);box-shadow:0 12px 28px rgba(23,43,84,0.12),inset 0 0 0 1px rgba(23,43,84,0.07);font-weight:800;font-size:15px}
+.navlink{color:#172B54;text-decoration:none;padding:10px 16px;border-radius:999px}.navlink:hover{background:#FFE08A;color:#172B54}
+.navlink[aria-current="page"]{background:#FFE08A}
+.langs{display:flex;padding:4px;border-radius:999px;background:rgba(255,255,255,0.72);font-weight:800;font-size:13px}
+.langs button{font:inherit;padding:8px 12px;border:0;border-radius:999px;background:transparent;color:#172B54;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#FFE08A}
+.langs button:focus-visible,.navlink:focus-visible,.brand:focus-visible{outline:3px solid #172B54;outline-offset:2px}
+
+/* Page title inside the sky band */
+.hero-in{position:relative;z-index:3;max-width:860px;margin:0 auto;padding:44px 24px 108px;display:flex;align-items:flex-end;gap:24px}
+.hero-text{flex:1 1 auto;min-width:0}
+.hero h1{margin:0;font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:clamp(36px,4.6vw,58px);line-height:1.1;letter-spacing:-0.015em}
+.sub{margin:14px 0 0;max-width:620px;font-size:19px;line-height:1.5;color:#24406F}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{display:inline-block;padding:8px 16px;border-radius:18px;background:rgba(255,255,255,0.88);box-shadow:0 4px 12px rgba(23,43,84,0.08);font-weight:800;font-size:14px;line-height:1.3;color:#1F5F8B}
+.chip a{color:#C2540F}
+.hero-art{position:relative;flex:none;width:190px;height:190px;margin-bottom:-58px}
+.hero-art .isl{position:absolute;left:0;bottom:0;width:190px}
+.hero-art .mas{position:absolute;left:44px;bottom:52px;width:104px}
+
+/* Sections: grey rounded boxes, as in the app's Privacy and Terms screens */
+.content{max-width:860px;margin:0 auto;padding:4px 24px 80px;box-sizing:border-box}
+.card{margin-top:16px;padding:26px 30px;border-radius:24px;background:#F5F7FB}
+.card:first-child{margin-top:0}
+.card h2{margin:0 0 10px;font-family:'Fredoka TR','Fredoka',system-ui;font-weight:600;font-size:23px;line-height:1.25;color:#172B54}
+.card p{margin:0 0 12px;font-weight:600;font-size:17px;line-height:1.65;color:#3B4A6B}
+.card p:last-child{margin-bottom:0}
+.card strong{font-weight:800;color:#172B54}
+
+/* Support */
+.mail{display:inline-flex;align-items:center;gap:10px;margin-top:6px;height:58px;padding:0 26px;border-radius:29px;background:#F26A1B;box-shadow:0 5px 0 #C24E0C;color:#FFFFFF;text-decoration:none;font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:20px;line-height:1;transition:transform .12s ease}
+.mail:hover{color:#FFFFFF;transform:translateY(2px)}
+.mail svg{flex:none}
+.qa{padding-top:16px;margin-top:16px;border-top:2px solid #E4E9F2}
+.qa:first-of-type{padding-top:4px;margin-top:4px;border-top:0}
+.qa h3{margin:0 0 6px;font-family:'Fredoka TR','Fredoka',system-ui;font-weight:600;font-size:19px;line-height:1.3;color:#172B54}
+
+/* 404 */
+.page-nf .hero{flex:1 0 auto;display:flex;flex-direction:column}
+.page-nf .topnav,.page-nf .hero-in{width:100%;box-sizing:border-box}
+.page-nf .hero-in{margin-top:auto;margin-bottom:auto}
+.nf{max-width:640px;padding-bottom:120px;flex-direction:column;align-items:center;text-align:center}
+.nf .scene{position:relative;width:240px;height:220px;margin:0 auto 8px}
+.nf .scene .isl{position:absolute;left:0;bottom:0;width:240px}
+.nf .scene .mas{position:absolute;left:62px;bottom:62px;width:118px}
+.nf .sub{margin-left:auto;margin-right:auto}
+.home-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:26px;height:60px;padding:0 30px;border-radius:30px;background:#F26A1B;box-shadow:0 5px 0 #C24E0C;color:#FFFFFF;text-decoration:none;font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:20px;line-height:1;transition:transform .12s ease}
+.home-btn:hover{color:#FFFFFF;transform:translateY(2px)}
+
+/* Footer (as on the landing page) */
+.foot{margin-top:auto;background:#172B54;color:#C9D3EA}
+.foot-in{max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.foot-brand{display:flex;align-items:center;gap:12px}
+.foot-brand img{width:40px;height:40px;border-radius:11px}
+.foot-name{font-family:'Fredoka TR','Fredoka',system-ui;font-weight:700;font-size:20px;color:#FFFFFF}
+.foot-small{font-size:13px}
+.foot-small a{color:#FFFFFF}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:800;font-size:15px}
+.foot-links a{color:#FFFFFF;text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.foot-links a[aria-current="page"]{color:#FFE08A}
+
+@media (prefers-reduced-motion:reduce){.float,.float2{animation:none}.mail,.home-btn{transition:none}}
+@media (max-width:820px){.navlinks{display:none}.hide-sm{display:none!important}}
+@media (max-width:620px){
+  .hero-in{padding:30px 20px 92px}
+  .hero-art{display:none}
+  .hero .cloud{display:none}
+  .sub{font-size:17px}
+  .chip{font-size:13px}
+  .content{padding:0 14px 60px}
+  .card{padding:20px 20px;border-radius:22px}
+  .card h2{font-size:20px}
+  .card p{font-size:16px;line-height:1.6}
+  .mail{font-size:18px;height:54px;padding:0 20px}
+}
+@media (max-width:400px){.topnav{gap:10px}.brandname{font-size:19px}.langs button{padding:7px 9px}}

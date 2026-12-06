@@ -13,12 +13,15 @@ Operated by **Town76 Labs** · Contact: `info@town76labs.com`
 | Privacy Policy | `/privacy/` |
 | Terms & Conditions | `/terms/` |
 | Support | `/support/` |
+| Page not found | `/404.html` |
 
-All pages are bilingual (English / Turkish) with a language toggle that defaults to the browser language.
+The marketing pages have one URL per language. The Privacy, Terms, Support and 404 pages hold both languages on one URL, with a TR/EN switch. The first language comes from `?lang=tr|en`, then the visitor's last choice, then the browser language. The landing page footers link with `?lang=` so visitors stay in their language.
 
 ## Updating content
 
 The legal copy mirrors `src/legal/legal-content.ts` in the MagneticBlox app repo. Keep the two in sync when the legal text changes.
+
+Each of `privacy/`, `terms/` and `support/` has one `index.html` with a Turkish half (`data-l="tr"`) and an English half (`data-l="en"`); edit the text there. These pages share the landing page's look through `assets/v2/pages.css` and `assets/v2/pages.js`.
 
 ## Hosting
 
