@@ -67,6 +67,7 @@ html[data-ui="tr"] [data-l="en"],html[data-ui="en"] [data-l="tr"]{display:none!i
 
 /* 404 */
 .page-nf .hero{flex:1 0 auto;display:flex;flex-direction:column}
+.page-nf .topnav,.page-nf .hero-in{width:100%;box-sizing:border-box}
 .page-nf .hero-in{margin-top:auto;margin-bottom:auto}
 .nf{max-width:640px;padding-bottom:120px;flex-direction:column;align-items:center;text-align:center}
 .nf .scene{position:relative;width:240px;height:220px;margin:0 auto 8px}
